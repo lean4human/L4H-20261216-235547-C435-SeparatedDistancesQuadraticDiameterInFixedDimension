@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235547-C435-SeparatedDistancesQuadraticDiameterInFixedDimension",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d249b7bc659a83baa8c5ac4aee08c8cf7049ef201a7014a2016d39eac51c73f1",
+      "source": {
+        "revision": "fc061ef9d086172c154f43457fd8bca37c048da6",
+        "path": "README.md",
+        "sha256": "3ae2cae9f1bcee78cff53c0a9732043ef492005dfcb81854b2098370260d0e2a",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Some unsolved problems, printed page 6, Problem 20. The fixed-dimension reading is stated in the notes to Erdős Problem 670 and in Tripodo, Section 1, statement 1.3.",
+        "prior_credit": "Paul Erdős asked the question and proved the one-dimensional case. John Tripodo refuted the conjecture in fixed dimension twenty-nine, as stated in Corollary 1.6 of Separated distances in fixed dimension."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed positive integer $d$ and every $\\varepsilon>0$, does there exist a threshold $N$ depending on $d$ and $\\varepsilon$ such that every qualifying set $A\\subseteq\\mathbb{R}^d$ with $n\\ge N$ points satisfies $\\operatorname{diam}(A)\\ge(1-\\varepsilon)n^2$? The proposed asymptotic lower bound is $(1+o(1))n^2$ as $n\\to\\infty$ for each fixed $d$.",
+          "title": "Erdős’s quadratic diameter conjecture for separated distances in fixed dimension",
+          "value": "The target fixes the conjectured leading coefficient at one and makes the size threshold depend on the ambient dimension and the tolerance. A formal disproof can use arbitrarily large counterexamples in one fixed dimension."
+        },
+        "zh": {
+          "statement": "是否对每个固定的正整数 $d$ 和每个 $\\varepsilon>0$，都存在可依赖于 $d$ 和 $\\varepsilon$ 的阈值 $N$，使每个满足下述条件且有 $n\\ge N$ 个点的点集 $A\\subseteq\\mathbb{R}^d$ 都满足 $\\operatorname{diam}(A)\\ge(1-\\varepsilon)n^2$？也就是说，对每个固定的 $d$，当 $n\\to\\infty$ 时，所问的渐近下界是 $(1+o(1))n^2$。",
+          "title": "Erdős 固定维数下分离距离的二次直径猜想",
+          "value": "该命题把所问下界的首项系数固定为一，并允许点数阈值依赖维数和误差容许值。形式化否证可以用同一维数中点数任意大的反例。"
+        }
+      }
+    }
+  }
 }
